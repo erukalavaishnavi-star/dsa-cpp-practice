@@ -2,7 +2,7 @@
 
 My accepted solutions from the course *Master C++*, published when a submission passes every test on the course's local judge.
 
-**Problems solved: 7** (7 Easy)
+**Problems solved: 8** (8 Easy)
 
 Each problem's folder has the statement, samples, my solution and every attempt I made.
 
@@ -17,3 +17,4 @@ Each problem's folder has the statement, samples, my solution and every attempt 
 | [Fix: Uptime Clock](M01-foundations/seconds-to-time) | Easy | 5 | 12 Nov 2026, 11:27 |
 | [Fix: Guest List](M01-foundations/greet-lines) | Easy | 1 | 12 Nov 2026, 11:34 |
 | [Class Average](M01-foundations/average-marks) | Easy | 1 | 12 Nov 2026, 11:43 |
+| [Fix: Last Digit, Even or Odd](M01-foundations/last-digit-parity) | Easy | 2 | 12 Nov 2026, 11:50 |
