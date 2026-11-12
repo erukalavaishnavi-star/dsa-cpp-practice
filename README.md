@@ -2,7 +2,7 @@
 
 My accepted solutions from the course *Master C++*, published when a submission passes every test on the course's local judge.
 
-**Problems solved: 4** (4 Easy)
+**Problems solved: 5** (5 Easy)
 
 Each problem's folder has the statement, samples, my solution and every attempt I made.
 
@@ -14,3 +14,4 @@ Each problem's folder has the statement, samples, my solution and every attempt 
 | [Hello, DSA!](M01-foundations/hello-dsa) | Easy | 2 | 4 Nov 2026, 12:37 |
 | [Welcome Board](M01-foundations/welcome-name) | Easy | 1 | 4 Nov 2026, 12:38 |
 | [Big Sum](M01-foundations/big-sum) | Easy | 4 | 4 Nov 2026, 13:59 |
+| [Fix: Uptime Clock](M01-foundations/seconds-to-time) | Easy | 5 | 12 Nov 2026, 11:27 |
