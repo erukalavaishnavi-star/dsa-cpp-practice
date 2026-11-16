@@ -2,7 +2,7 @@
 
 My accepted solutions from the course *Master C++*, published when a submission passes every test on the course's local judge.
 
-**Problems solved: 10** (9 Easy, 1 Medium)
+**Problems solved: 11** (9 Easy, 2 Medium)
 
 Each problem's folder has the statement, samples, my solution and every attempt I made.
 
@@ -20,3 +20,4 @@ Each problem's folder has the statement, samples, my solution and every attempt 
 | [Fix: Last Digit, Even or Odd](M01-foundations/last-digit-parity) | Easy | 2 | 12 Nov 2026, 11:50 |
 | [Shipping Boxes](M01-foundations/boxes-needed) | Medium | 3 | 16 Nov 2026, 10:42 |
 | [Leap Years](M01-foundations/leap-year) | Easy | 1 | 16 Nov 2026, 10:50 |
+| [Fix: Triangle Inspector](M01-foundations/triangle-kind) | Medium | 1 | 16 Nov 2026, 12:31 |
